@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #7765DA;
+  --color-brand-secondary: #5767D0;
+  --color-brand-accent: #4F0DCE;
+  --color-brand-offwhite: #F2F2F2;
+  --color-brand-dark: #373737;
+  --color-brand-medium: #6E6E6E;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-brand-dark;
+  }
+}
